@@ -1,15 +1,18 @@
+import { Link } from "react-router-dom";
+
 function Navbar() {
   return (
     <nav className="navbar">
 
-      <div className="logo">
+      <Link to="/" className="logo">
         <span className="logoIcon">☕</span>
         Sip<span>Zone</span>
-      </div>
+      </Link>
 
       <div className="navLinks">
-        <a className="active" href="#home">Home</a>
-        <a href="#menu">Menu</a>
+        <Link to="/" className="active">Home</Link>
+        <Link to="/menu">Menu</Link>
+
         <a href="#coffee">Coffee</a>
         <a href="#juices">Juices</a>
         <a href="#about">About</a>
