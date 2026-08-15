@@ -1,0 +1,234 @@
+.orderSuccessPage {
+  min-height: 100vh;
+
+  background:
+    radial-gradient(
+      circle at 50% 30%,
+      rgba(255, 138, 0, 0.12),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #100b05 0%,
+      #1a1208 55%,
+      #211508 100%
+    );
+
+  color: var(--text);
+}
+
+.orderSuccessCard {
+  width: 88%;
+  max-width: 760px;
+
+  margin: 90px auto 100px;
+
+  padding: 65px 45px;
+
+  text-align: center;
+
+  border-radius: 30px;
+
+  border: 1px solid rgba(255, 209, 102, 0.18);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(42, 27, 11, 0.94),
+      rgba(24, 15, 6, 0.97)
+    );
+
+  box-shadow:
+    0 25px 70px rgba(0, 0, 0, 0.28),
+    0 0 40px rgba(255, 138, 0, 0.05);
+}
+
+.successIcon {
+  width: 100px;
+  height: 100px;
+
+  margin: 0 auto 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  color: var(--yellow);
+
+  border: 1px solid var(--orange);
+
+  background: rgba(255, 138, 0, 0.08);
+
+  box-shadow:
+    0 0 30px rgba(255, 138, 0, 0.12);
+}
+
+.successTag {
+  color: var(--orange);
+
+  font-size: 12px;
+  font-weight: 600;
+
+  letter-spacing: 4px;
+
+  margin-bottom: 14px;
+}
+
+.orderSuccessCard h1 {
+  color: var(--text);
+
+  font-size: clamp(38px, 5vw, 60px);
+
+  line-height: 1.1;
+
+  margin-bottom: 20px;
+}
+
+.orderSuccessCard h1 span {
+  color: var(--yellow);
+}
+
+.successDescription {
+  max-width: 580px;
+
+  margin: 0 auto 30px;
+
+  color: var(--muted);
+
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.successActions {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 16px;
+
+  flex-wrap: wrap;
+}
+
+.successPrimaryBtn,
+.successSecondaryBtn {
+  min-width: 160px;
+
+  padding: 13px 24px;
+
+  border-radius: 30px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.successPrimaryBtn {
+  color: #1a1208;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--orange),
+      var(--yellow)
+    );
+}
+
+.successPrimaryBtn:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 10px 30px rgba(255, 138, 0, 0.25);
+}
+
+.successSecondaryBtn {
+  color: var(--yellow);
+
+  border: 1px solid var(--orange);
+
+  background: transparent;
+}
+
+.successSecondaryBtn:hover {
+  color: #1a1208;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--orange),
+      var(--yellow)
+    );
+
+  transform: translateY(-3px);
+}
+
+/* LIGHT MODE */
+
+body.light-mode .orderSuccessPage {
+  background:
+    radial-gradient(
+      circle at 50% 30%,
+      rgba(255, 138, 0, 0.1),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #ffffff,
+      #fff8ea,
+      #fff1d6
+    );
+}
+
+body.light-mode .orderSuccessCard {
+  background: rgba(255, 255, 255, 0.94);
+
+  border-color: rgba(255, 138, 0, 0.18);
+
+  box-shadow:
+    0 20px 50px rgba(86, 52, 13, 0.08);
+}
+
+body.light-mode .orderSuccessCard h1 {
+  color: #2b1b0b;
+}
+
+body.light-mode .orderSuccessCard h1 span {
+  color: #e97800;
+}
+
+body.light-mode .successDescription {
+  color: #78654e;
+}
+
+body.light-mode .successIcon {
+  color: #e97800;
+
+  background: rgba(255, 138, 0, 0.07);
+
+  border-color: #ff8a00;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .orderSuccessCard {
+    width: 92%;
+
+    padding: 50px 24px;
+
+    margin-top: 60px;
+  }
+
+  .successActions {
+    flex-direction: column;
+
+    align-items: stretch;
+  }
+
+  .successPrimaryBtn,
+  .successSecondaryBtn {
+    width: 100%;
+  }
+}

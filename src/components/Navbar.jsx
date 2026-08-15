@@ -1,15 +1,30 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
+import { ShoppingCart } from "lucide-react";
+import useCart from "../context/useCart";
 
 function Navbar() {
-  const [lightMode, setLightMode] = useState(false);
+  const { cartCount } = useCart();
+
+  const [lightMode, setLightMode] = useState(() => {
+    const savedTheme = localStorage.getItem("sipzone-theme");
+
+    return savedTheme === "light";
+  });
 
   useEffect(() => {
-    document.body.classList.toggle("light-mode", lightMode);
+    if (lightMode) {
+      document.body.classList.add("light-mode");
+      localStorage.setItem("sipzone-theme", "light");
+    } else {
+      document.body.classList.remove("light-mode");
+      localStorage.setItem("sipzone-theme", "dark");
+    }
   }, [lightMode]);
 
   return (
     <nav className="navbar">
+
       <Link to="/" className="logo">
         <span className="logoIcon">☕</span>
         Sip<span>Zone</span>
@@ -25,18 +40,31 @@ function Navbar() {
       </div>
 
       <div className="navActions">
+
         <button
           className="themeBtn"
-          onClick={() => setLightMode(!lightMode)}
+          onClick={() => setLightMode((current) => !current)}
           aria-label="Toggle theme"
         >
           {lightMode ? "🌙" : "☀️"}
         </button>
 
+        <Link to="/cart" className="cartBtn">
+          <ShoppingCart size={20} />
+
+          {cartCount > 0 && (
+            <span className="cartCount">
+              {cartCount}
+            </span>
+          )}
+        </Link>
+
         <Link to="/login" className="navLoginBtn">
           Login
         </Link>
+
       </div>
+
     </nav>
   );
 }

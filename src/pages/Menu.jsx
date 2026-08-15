@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import useCart from "../context/useCart";
 import "./Menu.css";
 
 const products = [
@@ -152,7 +153,7 @@ const products = [
 
 function Menu() {
   const [activeCategory, setActiveCategory] = useState("All");
-
+  const { addToCart } = useCart();
   const filteredProducts =
     activeCategory === "All"
       ? products
@@ -218,7 +219,10 @@ function Menu() {
                   <strong>{product.price}</strong>
                 </div>
 
-                <button className="addCartBtn">
+                <button
+                  className="addCartBtn"
+                  onClick={() => addToCart(product)}
+                >
                   Add to Cart <span>＋</span>
                 </button>
               </div>

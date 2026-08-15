@@ -310,6 +310,20 @@ body.light-mode .authInputGroup input {
 
   border-color: rgba(255, 138, 0, 0.2);
 }
+.authMessage {
+  margin: -4px 0 16px;
+
+  color: var(--orange);
+
+  font-size: 12px;
+  text-align: center;
+}
+
+.authSubmitBtn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
 
 /* RESPONSIVE */
 
