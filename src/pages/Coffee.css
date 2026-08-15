@@ -1,0 +1,386 @@
+.coffeePage {
+  min-height: 100vh;
+
+  background:
+    radial-gradient(
+      circle at 50% 20%,
+      rgba(255, 138, 0, 0.1),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #100b05 0%,
+      #1a1208 55%,
+      #211508 100%
+    );
+
+  color: var(--text);
+}
+
+.coffeeHero {
+  width: 90%;
+  margin: auto;
+
+  padding: 65px 0 45px;
+
+  text-align: center;
+}
+
+.coffeeTag {
+  color: var(--orange);
+
+  font-size: 13px;
+  font-weight: 600;
+
+  letter-spacing: 4px;
+
+  margin-bottom: 14px;
+}
+
+.coffeeHero h1 {
+  color: var(--text);
+
+  font-size: clamp(45px, 5vw, 70px);
+
+  font-weight: 800;
+
+  margin-bottom: 15px;
+}
+
+.coffeeHero h1 span {
+  color: var(--yellow);
+
+  text-shadow:
+    0 0 25px rgba(255, 209, 102, 0.2),
+    0 0 40px rgba(255, 138, 0, 0.08);
+}
+
+.coffeeHero p {
+  color: var(--muted);
+
+  font-size: 15px;
+}
+
+/* =========================
+   COFFEE GRID
+========================= */
+
+.coffeeGrid {
+  width: 88%;
+
+  margin: 0 auto 70px;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 28px;
+}
+
+/* =========================
+   COFFEE CARD
+========================= */
+
+.coffeeCard {
+  overflow: hidden;
+
+  border-radius: 24px;
+
+  border: 1px solid rgba(255, 209, 102, 0.14);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(42, 27, 11, 0.94),
+      rgba(24, 15, 6, 0.97)
+    );
+
+  box-shadow:
+    0 20px 45px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.02);
+
+  transition: 0.35s ease;
+}
+
+.coffeeCard:hover {
+  transform: translateY(-8px);
+
+  border-color: rgba(255, 138, 0, 0.65);
+
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.35),
+    0 0 30px rgba(255, 138, 0, 0.09);
+}
+
+/* =========================
+   IMAGE
+========================= */
+
+.coffeeImageWrap {
+  position: relative;
+
+  height: 260px;
+
+  overflow: hidden;
+}
+
+.coffeeImageWrap::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(24, 15, 6, 0.88),
+      transparent 45%
+    );
+}
+
+.coffeeImageWrap img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: 0.5s;
+}
+
+.coffeeCard:hover .coffeeImageWrap img {
+  transform: scale(1.08);
+}
+
+.coffeeBadge {
+  position: absolute;
+
+  top: 17px;
+  left: 17px;
+
+  z-index: 3;
+
+  padding: 7px 14px;
+
+  border-radius: 20px;
+
+  background: rgba(26, 18, 8, 0.84);
+
+  border: 1px solid rgba(255, 138, 0, 0.45);
+
+  color: var(--yellow);
+
+  font-size: 11px;
+  font-weight: 600;
+
+  backdrop-filter: blur(10px);
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.coffeeContent {
+  padding: 22px;
+}
+
+.coffeeTop {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 10px;
+}
+
+.coffeeTop h3 {
+  color: var(--text);
+
+  font-size: 19px;
+}
+
+.coffeeTop span {
+  color: var(--yellow);
+
+  font-size: 12px;
+}
+
+.coffeeContent > p {
+  color: var(--muted);
+
+  font-size: 12px;
+  line-height: 1.7;
+
+  min-height: 45px;
+
+  margin-bottom: 18px;
+}
+
+/* =========================
+   PRICE + CART
+========================= */
+
+.coffeeBottom {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+}
+
+.coffeePrice {
+  display: flex;
+
+  align-items: baseline;
+
+  gap: 5px;
+}
+
+.coffeePrice small {
+  color: #a89072;
+
+  font-size: 10px;
+}
+
+.coffeePrice strong {
+  color: var(--orange);
+
+  font-size: 23px;
+}
+
+.coffeeBottom button {
+  padding: 10px 17px;
+
+  border-radius: 25px;
+
+  border: 1px solid var(--orange);
+
+  background: transparent;
+
+  color: var(--yellow);
+
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.coffeeBottom button:hover {
+  color: #1a1208;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--orange),
+      var(--yellow)
+    );
+
+  border-color: transparent;
+
+  box-shadow:
+    0 0 22px rgba(255, 138, 0, 0.3);
+}
+
+/* =========================
+   LIGHT MODE
+========================= */
+
+body.light-mode .coffeePage {
+  background:
+    radial-gradient(
+      circle at 50% 20%,
+      rgba(255, 138, 0, 0.1),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #ffffff,
+      #fff8ea,
+      #fff1d6
+    );
+}
+
+body.light-mode .coffeeTag {
+  color: #e97800;
+}
+
+body.light-mode .coffeeHero h1,
+body.light-mode .coffeeTop h3 {
+  color: #2b1b0b;
+}
+
+body.light-mode .coffeeHero h1 span {
+  color: #e97800;
+}
+
+body.light-mode .coffeeHero p,
+body.light-mode .coffeeContent > p {
+  color: #78654e;
+}
+
+body.light-mode .coffeeCard {
+  background: rgba(255, 255, 255, 0.94);
+
+  border-color: rgba(255, 138, 0, 0.18);
+
+  box-shadow:
+    0 20px 45px rgba(86, 52, 13, 0.08);
+}
+
+body.light-mode .coffeeImageWrap::after {
+  background:
+    linear-gradient(
+      to top,
+      rgba(66, 39, 12, 0.18),
+      transparent 45%
+    );
+}
+
+body.light-mode .coffeeBadge {
+  color: #e97800;
+
+  background: rgba(255, 248, 234, 0.92);
+
+  border-color: rgba(255, 138, 0, 0.3);
+}
+
+body.light-mode .coffeeTop span {
+  color: #d88900;
+}
+
+body.light-mode .coffeePrice small {
+  color: #8b735a;
+}
+
+body.light-mode .coffeePrice strong {
+  color: #e97800;
+}
+
+body.light-mode .coffeeBottom button {
+  color: #e97800;
+
+  border-color: #ff8a00;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1050px) {
+  .coffeeGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .coffeeGrid {
+    width: 92%;
+
+    grid-template-columns: 1fr;
+  }
+
+  .coffeeImageWrap {
+    height: 240px;
+  }
+}

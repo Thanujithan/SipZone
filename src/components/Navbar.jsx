@@ -1,29 +1,42 @@
+import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 
 function Navbar() {
+  const [lightMode, setLightMode] = useState(false);
+
+  useEffect(() => {
+    document.body.classList.toggle("light-mode", lightMode);
+  }, [lightMode]);
+
   return (
     <nav className="navbar">
-
       <Link to="/" className="logo">
         <span className="logoIcon">☕</span>
         Sip<span>Zone</span>
       </Link>
 
       <div className="navLinks">
-        <Link to="/" className="active">Home</Link>
+        <Link to="/">Home</Link>
         <Link to="/menu">Menu</Link>
-
-        <a href="#coffee">Coffee</a>
-        <a href="#juices">Juices</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+        <Link to="/coffee">Coffee</Link>
+        <Link to="/juices">Juices</Link>
+        <Link to="/about">About</Link>
+        <Link to="/contact">Contact</Link>
       </div>
 
-      <button className="navLoginBtn">
-        <span className="loginIcon">♙</span>
-        Login
-      </button>
+      <div className="navActions">
+        <button
+          className="themeBtn"
+          onClick={() => setLightMode(!lightMode)}
+          aria-label="Toggle theme"
+        >
+          {lightMode ? "🌙" : "☀️"}
+        </button>
 
+        <Link to="/login" className="navLoginBtn">
+          Login
+        </Link>
+      </div>
     </nav>
   );
 }

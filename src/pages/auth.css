@@ -1,0 +1,354 @@
+.authPage {
+  min-height: 100vh;
+
+  background:
+    radial-gradient(
+      circle at 30% 40%,
+      rgba(255, 138, 0, 0.12),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #100b05 0%,
+      #1a1208 55%,
+      #211508 100%
+    );
+
+  color: var(--text);
+}
+
+.authContainer {
+  width: 88%;
+  min-height: calc(100vh - 100px);
+
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+
+  align-items: center;
+
+  gap: 70px;
+}
+
+/* LEFT SIDE */
+
+.authVisual {
+  position: relative;
+
+  padding: 40px;
+}
+
+.authGlow {
+  position: absolute;
+
+  width: 350px;
+  height: 350px;
+
+  left: 10%;
+  top: 20%;
+
+  border-radius: 50%;
+
+  background: rgba(255, 138, 0, 0.12);
+
+  filter: blur(90px);
+
+  pointer-events: none;
+}
+
+.authTag {
+  position: relative;
+
+  color: var(--orange);
+
+  font-size: 13px;
+  font-weight: 600;
+
+  letter-spacing: 4px;
+
+  margin-bottom: 15px;
+}
+
+.authVisual h1 {
+  position: relative;
+
+  color: var(--text);
+
+  font-size: clamp(48px, 5vw, 72px);
+
+  line-height: 1.05;
+
+  margin-bottom: 22px;
+}
+
+.authVisual h1 span {
+  color: var(--yellow);
+}
+
+.authVisual > p:last-child {
+  position: relative;
+
+  max-width: 520px;
+
+  color: var(--muted);
+
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* FORM CARD */
+
+.authCard {
+  width: 100%;
+  max-width: 500px;
+
+  padding: 38px;
+
+  border-radius: 28px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(42, 27, 11, 0.94),
+      rgba(24, 15, 6, 0.97)
+    );
+
+  border: 1px solid rgba(255, 209, 102, 0.18);
+
+  box-shadow:
+    0 25px 60px rgba(0, 0, 0, 0.28);
+}
+
+.authCard h2 {
+  color: var(--text);
+
+  font-size: 30px;
+
+  margin-bottom: 25px;
+}
+
+.formTag {
+  color: var(--orange);
+
+  font-size: 12px;
+  font-weight: 600;
+
+  letter-spacing: 3px;
+
+  margin-bottom: 8px;
+}
+
+.authInputGroup {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+
+  margin-bottom: 18px;
+}
+
+.authInputGroup label {
+  color: var(--light-yellow);
+
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.authInputGroup input {
+  width: 100%;
+
+  padding: 14px 16px;
+
+  border-radius: 14px;
+
+  border: 1px solid rgba(255, 209, 102, 0.16);
+
+  outline: none;
+
+  background: rgba(16, 11, 5, 0.72);
+
+  color: var(--text);
+
+  font-size: 13px;
+}
+
+.authInputGroup input::placeholder {
+  color: #8f7b61;
+}
+
+.authInputGroup input:focus {
+  border-color: var(--orange);
+
+  box-shadow:
+    0 0 0 3px rgba(255, 138, 0, 0.08);
+}
+
+/* OPTIONS */
+
+.authOptions {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 15px;
+
+  margin-bottom: 22px;
+
+  color: var(--muted);
+
+  font-size: 11px;
+}
+
+.authOptions label {
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+}
+
+.authOptions a {
+  color: var(--yellow);
+}
+
+/* SUBMIT */
+
+.authSubmitBtn {
+  width: 100%;
+
+  padding: 14px 20px;
+
+  border-radius: 30px;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--orange),
+      var(--yellow)
+    );
+
+  color: #1a1208;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  box-shadow:
+    0 0 22px rgba(255, 138, 0, 0.2);
+
+  transition: 0.3s ease;
+}
+
+.authSubmitBtn:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 10px 30px rgba(255, 138, 0, 0.25);
+}
+
+.authSwitch {
+  margin-top: 22px;
+
+  text-align: center;
+
+  color: var(--muted);
+
+  font-size: 12px;
+}
+
+.authSwitch a {
+  margin-left: 5px;
+
+  color: var(--orange);
+
+  font-weight: 600;
+}
+
+/* LIGHT MODE */
+
+body.light-mode .authPage {
+  background:
+    radial-gradient(
+      circle at 30% 40%,
+      rgba(255, 138, 0, 0.1),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #ffffff,
+      #fff8ea,
+      #fff1d6
+    );
+}
+
+body.light-mode .authVisual h1,
+body.light-mode .authCard h2 {
+  color: #2b1b0b;
+}
+
+body.light-mode .authVisual > p:last-child,
+body.light-mode .authSwitch,
+body.light-mode .authOptions {
+  color: #78654e;
+}
+
+body.light-mode .authCard {
+  background: rgba(255, 255, 255, 0.94);
+
+  border-color: rgba(255, 138, 0, 0.18);
+}
+
+body.light-mode .authInputGroup label {
+  color: #6f4c28;
+}
+
+body.light-mode .authInputGroup input {
+  color: #2b1b0b;
+
+  background: rgba(255, 248, 234, 0.92);
+
+  border-color: rgba(255, 138, 0, 0.2);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .authContainer {
+    grid-template-columns: 1fr;
+
+    padding: 60px 0;
+
+    text-align: center;
+  }
+
+  .authVisual {
+    padding: 20px;
+  }
+
+  .authVisual > p:last-child {
+    margin: auto;
+  }
+
+  .authCard {
+    margin: auto;
+
+    text-align: left;
+  }
+}
+
+@media (max-width: 500px) {
+  .authContainer {
+    width: 92%;
+  }
+
+  .authCard {
+    padding: 28px 22px;
+  }
+
+  .authOptions {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+}

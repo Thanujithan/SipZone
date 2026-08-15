@@ -1,5 +1,6 @@
 import { useState } from "react";
 import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
 import "./Menu.css";
 
 const products = [
@@ -28,7 +29,7 @@ const products = [
     description: "Strong, bold and freshly brewed espresso.",
   },
   {
-    id: 2,
+    id: 4,
     name: "Cold Brew",
     category: "Coffee",
     price: 850,
@@ -36,7 +37,7 @@ const products = [
     description: "Slow-brewed cold coffee with a bold and refreshing flavour.",
   },
   {
-    id: 2,
+    id: 5,
     name: "Latte",
     category: "Coffee",
     price: 850,
@@ -44,7 +45,7 @@ const products = [
     description: "Smooth espresso blended with creamy steamed milk.",
   },
    {
-    id: 2,
+    id: 6,
     name: "Mocha",
     category: "Coffee",
     price: 850,
@@ -52,7 +53,7 @@ const products = [
     description: "Rich espresso blended with creamy milk and chocolate.",
   },
   {
-    id: 4,
+    id: 7,
     name: "Mango Juice",
     category: "Juice",
     price: 650,
@@ -60,7 +61,7 @@ const products = [
     description: "Fresh tropical mango blended to perfection.",
   },
   {
-    id: 5,
+    id: 8,
     name: "Orange Juice",
     category: "Juice",
     price: 600,
@@ -68,7 +69,7 @@ const products = [
     description: "Refreshing citrus juice made from fresh oranges.",
   },
   {
-    id: 5,
+    id: 9,
     name: "Watermelon Juice",
     category: "Juice",
     price: 600,
@@ -76,7 +77,7 @@ const products = [
     description: "Refreshing and hydrating juice made from fresh watermelons.",
   },
   {
-    id: 5,
+    id: 10,
     name: "Pineapple Juice",
     category: "Juice",
     price: 600,
@@ -84,7 +85,7 @@ const products = [
     description: "A sweet and tangy tropical drink bursting with fresh pineapple flavour.",
   },
   {
-    id: 5,
+    id: 11,
     name: "Strawberry Juice",
     category: "Juice",
     price: 600,
@@ -92,7 +93,7 @@ const products = [
     description: "A naturally sweet and fruity drink bursting with fresh strawberry flavour.",
   },
   {
-    id: 5,
+    id: 12,
     name: "Mixed Fruit Juice",
     category: "Juice",
     price: 600,
@@ -100,12 +101,52 @@ const products = [
     description: "A delicious blend of fresh fruits packed with sweet and refreshing flavours.",
   },
   {
-    id: 6,
+    id: 13,
     name: "Strawberry Smoothie",
     category: "Smoothie",
     price: 900,
     image: "/images/strawberry-smoothie.jpg",
     description: "Creamy strawberry smoothie with a fruity finish.",
+  },
+  {
+    id: 14,
+    name: "Mango Smoothie",
+    category: "Smoothie",
+    price: 900,
+    image: "/images/mango-smoothie.jpg",
+    description: "A rich and velvety smoothie bursting with sweet tropical mango flavour.",
+  },
+  {
+    id: 15,
+    name: "Banana Smoothie",
+    category: "Smoothie",
+    price: 900,
+    image: "/images/banana-smoothie.jpg",
+    description: "Smooth and creamy with the naturally sweet taste of ripe bananas.",
+  },
+  {
+    id: 16,
+    name: "Mixed Berry Smoothie",
+    category: "Smoothie",
+    price: 900,
+    image: "/images/mix-smoothie.jpg",
+    description: "A creamy blend of mixed berries with a sweet and refreshing taste.",
+  },
+  {
+    id: 17,
+    name: "Chocolate Banana Smoothie",
+    category: "Smoothie",
+    price: 900,
+    image: "/images/choco-smoothie.jpg",
+    description: "A delicious blend of rich chocolate and sweet banana with a smooth, creamy taste.",
+  },
+  {
+    id: 18,
+    name: "Tropical Fruit Smoothie",
+    category: "Smoothie",
+    price: 900,
+    image: "/images/trop-smoothie.jpg",
+    description: "A refreshing tropical blend of mango, pineapple and fresh fruits with a smooth, creamy taste.",
   },
 ];
 
@@ -150,7 +191,7 @@ function Menu() {
         </div>
       </section>
 
-      <section className="productsGrid">
+        <section className="productsGrid">
         {filteredProducts.map((product) => (
           <div className="productCard" key={product.id}>
             <div className="productImageWrap">
@@ -185,6 +226,10 @@ function Menu() {
           </div>
         ))}
       </section>
+
+      {/* FOOTER */}
+      <Footer />
+
     </div>
   );
 }

@@ -1,0 +1,535 @@
+.aboutPage {
+  min-height: 100vh;
+
+  background:
+    radial-gradient(
+      circle at 70% 25%,
+      rgba(255, 138, 0, 0.1),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #100b05 0%,
+      #1a1208 55%,
+      #211508 100%
+    );
+
+  color: var(--text);
+}
+
+/* =========================
+   HERO
+========================= */
+
+.aboutHero {
+  width: 88%;
+  margin: auto;
+
+  min-height: 650px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  align-items: center;
+
+  gap: 70px;
+
+  padding: 60px 0;
+}
+
+.aboutTag,
+.valuesTag {
+  color: var(--orange);
+
+  font-size: 13px;
+  font-weight: 600;
+
+  letter-spacing: 4px;
+
+  margin-bottom: 15px;
+}
+
+.aboutText h1 {
+  color: var(--text);
+
+  font-size: clamp(45px, 5vw, 72px);
+
+  line-height: 1.05;
+
+  margin-bottom: 25px;
+}
+
+.aboutText h1 span {
+  color: var(--yellow);
+
+  text-shadow:
+    0 0 25px rgba(255, 209, 102, 0.2),
+    0 0 40px rgba(255, 138, 0, 0.08);
+}
+
+.aboutDescription {
+  max-width: 600px;
+
+  color: var(--muted);
+
+  font-size: 14px;
+  line-height: 1.9;
+
+  margin-bottom: 15px;
+}
+
+/* =========================
+   STATS
+========================= */
+
+.aboutStats {
+  display: flex;
+
+  gap: 45px;
+
+  margin-top: 32px;
+}
+
+.aboutStats div {
+  display: flex;
+  flex-direction: column;
+}
+
+.aboutStats strong {
+  color: var(--orange);
+
+  font-size: 27px;
+}
+
+.aboutStats span {
+  color: var(--muted);
+
+  font-size: 11px;
+}
+
+/* =========================
+   RIGHT SIDE
+========================= */
+
+.aboutVisual {
+  position: relative;
+
+  height: 500px;
+}
+
+.aboutGlow {
+  position: absolute;
+
+  width: 350px;
+  height: 350px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 138, 0, 0.13);
+
+  filter: blur(80px);
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  pointer-events: none;
+}
+
+/* =========================
+   ABOUT CARDS
+========================= */
+
+.aboutCard {
+  position: absolute;
+
+  width: 260px;
+
+  padding: 28px;
+
+  border-radius: 24px;
+
+  background: rgba(42, 27, 11, 0.88);
+
+  border: 1px solid rgba(255, 209, 102, 0.2);
+
+  backdrop-filter: blur(15px);
+
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.02);
+
+  z-index: 2;
+
+  transition: 0.3s ease;
+}
+
+.aboutCard:hover {
+  transform: translateY(-7px);
+
+  border-color: var(--orange);
+
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.32),
+    0 0 25px rgba(255, 138, 0, 0.12);
+}
+
+/* ORIGINAL CARD POSITIONS */
+
+.mainCard {
+  top: 20px;
+  left: 100px;
+}
+
+.juiceCardAbout {
+  top: 190px;
+  right: 0;
+}
+
+.smoothieCard {
+  bottom: 15px;
+  left: 35px;
+}
+
+/* =========================
+   PROFESSIONAL ICONS
+========================= */
+
+.aboutIcon {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  color: var(--yellow);
+
+  background: rgba(255, 138, 0, 0.08);
+
+  border: 1px solid rgba(255, 138, 0, 0.35);
+
+  box-shadow:
+    inset 0 0 18px rgba(255, 209, 102, 0.04),
+    0 0 15px rgba(255, 138, 0, 0.06);
+
+  transition: 0.3s ease;
+}
+
+.aboutIcon svg {
+  width: 25px;
+  height: 25px;
+
+  stroke-width: 1.8;
+}
+
+.aboutCard:hover .aboutIcon {
+  background:
+    linear-gradient(
+      135deg,
+      var(--orange),
+      var(--yellow)
+    );
+
+  color: #1a1208;
+
+  border-color: transparent;
+
+  box-shadow:
+    0 0 22px rgba(255, 138, 0, 0.3);
+}
+
+.aboutCard h3 {
+  font-size: 17px;
+
+  margin: 12px 0 8px;
+
+  color: var(--text);
+}
+
+.aboutCard p {
+  color: var(--muted);
+
+  font-size: 11px;
+  line-height: 1.7;
+
+  margin: 0;
+}
+
+/* =========================
+   VALUES SECTION
+========================= */
+
+.valuesSection {
+  width: 88%;
+
+  margin: auto;
+
+  padding: 50px 0 80px;
+
+  text-align: center;
+}
+
+.valuesSection h2 {
+  color: var(--text);
+
+  font-size: clamp(35px, 4vw, 55px);
+
+  margin-bottom: 40px;
+}
+
+.valuesSection h2 span {
+  color: var(--yellow);
+}
+
+.valuesGrid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 24px;
+}
+
+.valueCard {
+  padding: 32px 25px;
+
+  border-radius: 22px;
+
+  background: rgba(42, 27, 11, 0.78);
+
+  border: 1px solid rgba(255, 209, 102, 0.14);
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.02);
+
+  transition: 0.3s;
+}
+
+.valueCard:hover {
+  transform: translateY(-7px);
+
+  border-color: rgba(255, 138, 0, 0.6);
+
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.2),
+    0 0 28px rgba(255, 138, 0, 0.08);
+}
+
+.valueIcon {
+  width: 55px;
+  height: 55px;
+
+  margin: auto auto 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  border: 1px solid var(--orange);
+
+  color: var(--yellow);
+
+  font-size: 21px;
+
+  background: rgba(255, 138, 0, 0.06);
+
+  box-shadow:
+    0 0 15px rgba(255, 138, 0, 0.06);
+}
+
+.valueIcon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.valueCard h3 {
+  color: var(--text);
+
+  font-size: 15px;
+
+  margin-bottom: 8px;
+}
+
+.valueCard p {
+  color: var(--muted);
+
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* =========================
+   LIGHT MODE
+========================= */
+
+body.light-mode .aboutPage {
+  background:
+    radial-gradient(
+      circle at 70% 25%,
+      rgba(255, 138, 0, 0.1),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #ffffff,
+      #fff8ea,
+      #fff1d6
+    );
+
+  color: #2b1b0b;
+}
+
+body.light-mode .aboutTag,
+body.light-mode .valuesTag {
+  color: #e97800;
+}
+
+body.light-mode .aboutText h1,
+body.light-mode .aboutCard h3,
+body.light-mode .valuesSection h2,
+body.light-mode .valueCard h3 {
+  color: #2b1b0b;
+}
+
+body.light-mode .aboutText h1 span,
+body.light-mode .valuesSection h2 span {
+  color: #e97800;
+}
+
+body.light-mode .aboutDescription,
+body.light-mode .aboutCard p,
+body.light-mode .valueCard p,
+body.light-mode .aboutStats span {
+  color: #78654e;
+}
+
+body.light-mode .aboutStats strong {
+  color: #e97800;
+}
+
+body.light-mode .aboutCard,
+body.light-mode .valueCard {
+  background: rgba(255, 255, 255, 0.92);
+
+  border-color: rgba(255, 138, 0, 0.18);
+
+  box-shadow:
+    0 18px 40px rgba(86, 52, 13, 0.07);
+}
+
+body.light-mode .aboutIcon,
+body.light-mode .valueIcon {
+  color: #e97800;
+
+  background: rgba(255, 138, 0, 0.06);
+
+  border-color: rgba(255, 138, 0, 0.35);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1100px) {
+  .aboutHero {
+    grid-template-columns: 1fr;
+
+    text-align: center;
+
+    gap: 20px;
+  }
+
+  .aboutDescription {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .aboutStats {
+    justify-content: center;
+  }
+
+  .aboutVisual {
+    max-width: 700px;
+
+    margin: auto;
+  }
+
+  .valuesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .aboutHero {
+    width: 92%;
+
+    padding: 45px 0;
+  }
+
+  .aboutText h1 {
+    font-size: 48px;
+  }
+
+  .aboutStats {
+    gap: 20px;
+
+    flex-wrap: wrap;
+  }
+
+  .aboutVisual {
+    height: 560px;
+
+    transform: scale(0.85);
+
+    transform-origin: top center;
+
+    margin-bottom: -70px;
+  }
+
+  .mainCard {
+    top: 20px;
+    left: 50%;
+
+    transform: translateX(-50%);
+  }
+
+  .mainCard:hover {
+    transform: translateX(-50%) translateY(-7px);
+  }
+
+  .juiceCardAbout {
+    top: 205px;
+    right: 0;
+  }
+
+  .smoothieCard {
+    bottom: 10px;
+    left: 0;
+  }
+
+  .valuesGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .aboutText h1 {
+    font-size: 40px;
+  }
+
+  .aboutStats {
+    flex-direction: column;
+
+    align-items: center;
+  }
+
+  .aboutVisual {
+    transform: scale(0.72);
+
+    margin-bottom: -130px;
+  }
+}
