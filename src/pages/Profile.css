@@ -1,0 +1,1205 @@
+/* =====================================================
+   PROFILE PAGE
+===================================================== */
+
+.profilePage {
+  min-height: 100vh;
+
+  background:
+    radial-gradient(
+      circle at 60% 20%,
+      rgba(255, 138, 0, 0.1),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #100b05 0%,
+      #1a1208 55%,
+      #211508 100%
+    );
+
+  color: var(--text);
+}
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.profileHero {
+  width: 88%;
+
+  margin: auto;
+
+  padding: 60px 0 38px;
+
+  text-align: center;
+}
+
+.profileTag {
+  color: var(--orange);
+
+  font-size: 12px;
+  font-weight: 600;
+
+  letter-spacing: 4px;
+
+  margin-bottom: 12px;
+}
+
+.profileHero h1 {
+  font-size: clamp(38px, 5vw, 62px);
+
+  line-height: 1.1;
+
+  margin-bottom: 14px;
+}
+
+.profileHero h1 span {
+  color: var(--yellow);
+}
+
+.profileHero > p {
+  color: var(--muted);
+
+  font-size: 14px;
+}
+
+/* =====================================================
+   DASHBOARD
+===================================================== */
+
+.profileDashboard {
+  width: 88%;
+
+  margin: 0 auto 90px;
+
+  display: grid;
+
+  grid-template-columns: 280px 1fr;
+
+  gap: 28px;
+
+  align-items: start;
+}
+
+/* =====================================================
+   SIDEBAR
+===================================================== */
+
+.profileSidebar {
+  position: sticky;
+
+  top: 115px;
+
+  padding: 30px 20px;
+
+  text-align: center;
+
+  border-radius: 26px;
+
+  border:
+    1px solid rgba(255, 209, 102, 0.16);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(42, 27, 11, 0.95),
+      rgba(24, 15, 6, 0.97)
+    );
+
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.23);
+}
+
+.profileAvatarLarge {
+  width: 90px;
+  height: 90px;
+
+  margin: 0 auto 17px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--orange),
+      var(--yellow)
+    );
+
+  box-shadow:
+    0 0 28px rgba(255, 138, 0, 0.2);
+}
+
+.profileSidebar h2 {
+  font-size: 21px;
+
+  margin-bottom: 5px;
+}
+
+.profileSidebar > p {
+  color: var(--muted);
+
+  font-size: 11px;
+
+  overflow-wrap: anywhere;
+}
+
+.profileRoleBadge {
+  display: inline-block;
+
+  margin-top: 12px;
+
+  padding: 5px 13px;
+
+  border-radius: 20px;
+
+  background:
+    rgba(255, 138, 0, 0.09);
+
+  color: var(--orange);
+
+  font-size: 10px;
+  font-weight: 600;
+
+  text-transform: capitalize;
+}
+
+.profileSideDivider {
+  height: 1px;
+
+  margin: 25px 0 15px;
+
+  background:
+    rgba(255, 209, 102, 0.12);
+}
+
+/* SIDEBAR BUTTONS */
+
+.profileSideButton {
+  width: 100%;
+
+  padding: 12px 14px;
+
+  margin: 3px 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 11px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: transparent;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.profileSideButton:hover {
+  color: var(--yellow);
+
+  background:
+    rgba(255, 138, 0, 0.07);
+}
+
+.profileSideButton.active {
+  color: #1a1208;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--orange),
+      var(--yellow)
+    );
+
+  font-weight: 600;
+}
+
+.logoutProfileBtn {
+  margin-top: 12px;
+
+  color: #ff7666;
+}
+
+.logoutProfileBtn:hover {
+  color: white;
+
+  background: #d94b38;
+}
+
+/* =====================================================
+   CONTENT
+===================================================== */
+
+.profileContent {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 24px;
+}
+
+/* =====================================================
+   QUICK STATS
+===================================================== */
+
+.profileStatsGrid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 18px;
+}
+
+.profileStatCard {
+  padding: 22px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  border-radius: 20px;
+
+  border:
+    1px solid rgba(255, 209, 102, 0.14);
+
+  background:
+    rgba(42, 27, 11, 0.82);
+
+  transition: 0.3s ease;
+}
+
+.profileStatCard:hover {
+  transform: translateY(-5px);
+
+  border-color:
+    rgba(255, 138, 0, 0.5);
+
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.18);
+}
+
+.profileStatIcon {
+  width: 52px;
+  height: 52px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 15px;
+
+  color: var(--yellow);
+
+  background:
+    rgba(255, 138, 0, 0.08);
+
+  border:
+    1px solid rgba(255, 138, 0, 0.25);
+}
+
+.profileStatCard div:nth-child(2) {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.profileStatCard strong {
+  color: var(--orange);
+
+  font-size: 23px;
+}
+
+.profileStatCard span {
+  color: var(--muted);
+
+  font-size: 10px;
+}
+
+/* =====================================================
+   SECTION CARD
+===================================================== */
+
+.profileSectionCard {
+  padding: 30px;
+
+  border-radius: 24px;
+
+  border:
+    1px solid rgba(255, 209, 102, 0.14);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(42, 27, 11, 0.9),
+      rgba(24, 15, 6, 0.95)
+    );
+
+  box-shadow:
+    0 20px 45px rgba(0, 0, 0, 0.18);
+}
+
+.profileSectionHeader {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-bottom: 25px;
+}
+
+.profileSectionHeader p {
+  color: var(--orange);
+
+  font-size: 10px;
+  font-weight: 600;
+
+  letter-spacing: 3px;
+
+  margin-bottom: 5px;
+}
+
+.profileSectionHeader h2 {
+  font-size: 22px;
+}
+
+/* =====================================================
+   EDIT BUTTON
+===================================================== */
+
+.profileEditBtn,
+.viewAllBtn {
+  padding: 10px 16px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  border-radius: 24px;
+
+  border:
+    1px solid rgba(255, 138, 0, 0.4);
+
+  background: transparent;
+
+  color: var(--yellow);
+
+  font-size: 11px;
+
+  transition: 0.25s ease;
+}
+
+.profileEditBtn:hover,
+.viewAllBtn:hover {
+  color: #1a1208;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--orange),
+      var(--yellow)
+    );
+}
+
+/* =====================================================
+   ACCOUNT INFORMATION
+===================================================== */
+
+.profileInfoGrid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 15px;
+}
+
+.profileInfoItem {
+  padding: 17px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  border-radius: 16px;
+
+  background:
+    rgba(255, 138, 0, 0.025);
+
+  border:
+    1px solid rgba(255, 209, 102, 0.1);
+}
+
+.profileInfoIcon {
+  width: 45px;
+  height: 45px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 13px;
+
+  color: var(--yellow);
+
+  background:
+    rgba(255, 138, 0, 0.08);
+}
+
+.profileInfoItem > div:last-child {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.profileInfoItem span {
+  color: var(--muted);
+
+  font-size: 10px;
+}
+
+.profileInfoItem strong {
+  color: var(--text);
+
+  font-size: 12px;
+}
+
+/* =====================================================
+   EMPTY ORDERS
+===================================================== */
+
+.emptyOrders {
+  padding: 35px 20px;
+
+  text-align: center;
+
+  border-radius: 18px;
+
+  border:
+    1px dashed rgba(255, 138, 0, 0.25);
+
+  background:
+    rgba(255, 138, 0, 0.025);
+}
+
+.emptyOrdersIcon {
+  width: 65px;
+  height: 65px;
+
+  margin: 0 auto 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  color: var(--yellow);
+
+  background:
+    rgba(255, 138, 0, 0.08);
+}
+
+.emptyOrders h3 {
+  font-size: 16px;
+
+  margin-bottom: 6px;
+}
+
+.emptyOrders p {
+  color: var(--muted);
+
+  font-size: 11px;
+
+  margin-bottom: 18px;
+}
+
+.emptyOrders button {
+  padding: 10px 20px;
+
+  border-radius: 25px;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--orange),
+      var(--yellow)
+    );
+
+  color: #1a1208;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* =====================================================
+   SECURITY
+===================================================== */
+
+.securityContent {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+}
+
+.securityIcon {
+  width: 55px;
+  height: 55px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 15px;
+
+  color: var(--yellow);
+
+  background:
+    rgba(255, 138, 0, 0.08);
+}
+
+.securityContent > div:nth-child(2) {
+  flex: 1;
+}
+
+.securityContent h3 {
+  font-size: 14px;
+
+  margin-bottom: 4px;
+}
+
+.securityContent p {
+  color: var(--muted);
+
+  font-size: 10px;
+}
+
+.changePasswordBtn {
+  padding: 10px 16px;
+
+  border-radius: 24px;
+
+  border:
+    1px solid rgba(255, 138, 0, 0.4);
+
+  background: transparent;
+
+  color: var(--yellow);
+
+  font-size: 11px;
+}
+
+/* =====================================================
+   LOGIN REQUIRED
+===================================================== */
+
+.profileLoginRequired {
+  width: 88%;
+  max-width: 550px;
+
+  margin: 100px auto;
+
+  padding: 55px;
+
+  text-align: center;
+
+  border-radius: 25px;
+
+  border:
+    1px solid rgba(255, 209, 102, 0.16);
+
+  background:
+    rgba(42, 27, 11, 0.84);
+}
+
+.profileLoginRequired svg {
+  color: var(--yellow);
+
+  margin-bottom: 15px;
+}
+
+.profileLoginRequired h2 {
+  margin-bottom: 8px;
+}
+
+.profileLoginRequired p {
+  color: var(--muted);
+
+  margin-bottom: 20px;
+}
+
+.profileLoginRequired button {
+  padding: 11px 22px;
+
+  border-radius: 25px;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--orange),
+      var(--yellow)
+    );
+
+  color: #1a1208;
+
+  font-weight: 600;
+}
+
+/* =====================================================
+   LIGHT MODE
+===================================================== */
+
+body.light-mode .profilePage {
+  background:
+    radial-gradient(
+      circle at 60% 20%,
+      rgba(255, 138, 0, 0.1),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #ffffff,
+      #fff8ea,
+      #fff1d6
+    );
+
+  color: #2b1b0b;
+}
+
+body.light-mode .profileSidebar,
+body.light-mode .profileStatCard,
+body.light-mode .profileSectionCard {
+  background:
+    rgba(255, 255, 255, 0.94);
+
+  border-color:
+    rgba(255, 138, 0, 0.17);
+
+  box-shadow:
+    0 20px 45px rgba(86, 52, 13, 0.06);
+}
+
+body.light-mode .profileSidebar h2,
+body.light-mode .profileSectionHeader h2,
+body.light-mode .profileInfoItem strong,
+body.light-mode .emptyOrders h3,
+body.light-mode .securityContent h3 {
+  color: #2b1b0b;
+}
+
+body.light-mode .profileSidebar > p,
+body.light-mode .profileStatCard span,
+body.light-mode .profileInfoItem span,
+body.light-mode .emptyOrders p,
+body.light-mode .securityContent p {
+  color: #78654e;
+}
+
+body.light-mode .profileInfoItem {
+  background:
+    rgba(255, 138, 0, 0.025);
+
+  border-color:
+    rgba(255, 138, 0, 0.12);
+}
+
+body.light-mode .profileSideButton {
+  color: #6f5b45;
+}
+
+body.light-mode .profileSideButton:hover {
+  color: #e97800;
+}
+
+/* =====================================================
+   EDIT PROFILE MODAL
+===================================================== */
+
+.editProfileOverlay {
+  position: fixed;
+  inset: 0;
+
+  padding: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(8, 5, 2, 0.75);
+
+  backdrop-filter: blur(8px);
+
+  z-index: 10000;
+}
+
+.editProfileModal {
+  width: 100%;
+  max-width: 520px;
+
+  max-height: 90vh;
+  overflow-y: auto;
+
+  padding: 30px;
+
+  border-radius: 26px;
+
+  border: 1px solid rgba(255, 209, 102, 0.18);
+
+  background:
+    linear-gradient(
+      145deg,
+      #2a1b0b,
+      #181006
+    );
+
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.45),
+    0 0 35px rgba(255, 138, 0, 0.08);
+}
+
+/* HEADER */
+
+.editModalHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-bottom: 26px;
+}
+
+.editModalHeader p {
+  color: var(--orange);
+
+  font-size: 10px;
+  font-weight: 600;
+
+  letter-spacing: 3px;
+
+  margin-bottom: 5px;
+}
+
+.editModalHeader h2 {
+  color: var(--text);
+
+  font-size: 25px;
+}
+
+.closeEditModal {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(255, 138, 0, 0.25);
+
+  background: rgba(255, 138, 0, 0.05);
+
+  color: var(--yellow);
+
+  transition: 0.25s ease;
+}
+
+.closeEditModal:hover {
+  color: #1a1208;
+
+  background: var(--yellow);
+}
+
+/* INPUTS */
+
+.editInputGroup {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+
+  margin-bottom: 18px;
+}
+
+.editInputGroup label {
+  color: var(--light-yellow);
+
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.editInputGroup small {
+  color: var(--muted);
+
+  font-size: 9px;
+}
+
+.editInputWrap,
+.editTextareaWrap {
+  width: 100%;
+
+  display: flex;
+
+  gap: 11px;
+
+  border-radius: 14px;
+
+  border: 1px solid rgba(255, 209, 102, 0.15);
+
+  background: rgba(16, 11, 5, 0.72);
+
+  color: var(--orange);
+
+  transition: 0.25s ease;
+}
+
+.editInputWrap {
+  align-items: center;
+
+  padding: 0 14px;
+}
+
+.editTextareaWrap {
+  align-items: flex-start;
+
+  padding: 14px;
+}
+
+.editInputWrap:focus-within,
+.editTextareaWrap:focus-within {
+  border-color: var(--orange);
+
+  box-shadow:
+    0 0 0 3px rgba(255, 138, 0, 0.07);
+}
+
+.editInputWrap input,
+.editTextareaWrap textarea {
+  width: 100%;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: var(--text);
+
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.editInputWrap input {
+  min-height: 48px;
+}
+
+.editTextareaWrap textarea {
+  resize: vertical;
+
+  min-height: 90px;
+}
+
+.disabledInput {
+  opacity: 0.55;
+}
+
+/* MESSAGE */
+
+.profileUpdateMessage {
+  margin: 5px 0 16px;
+
+  color: var(--orange);
+
+  font-size: 11px;
+
+  text-align: center;
+}
+
+/* BUTTONS */
+
+.editModalActions {
+  display: flex;
+  justify-content: flex-end;
+
+  gap: 12px;
+
+  margin-top: 25px;
+}
+
+.cancelEditBtn,
+.saveProfileBtn {
+  min-width: 135px;
+
+  padding: 12px 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  border-radius: 25px;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.cancelEditBtn {
+  border: 1px solid rgba(255, 138, 0, 0.3);
+
+  background: transparent;
+
+  color: var(--muted);
+}
+
+.saveProfileBtn {
+  border: none;
+
+  color: #1a1208;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--orange),
+      var(--yellow)
+    );
+}
+
+.saveProfileBtn:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 25px rgba(255, 138, 0, 0.2);
+}
+
+.saveProfileBtn:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+
+  transform: none;
+}
+
+/* =========================
+   MODAL LIGHT MODE
+========================= */
+
+body.light-mode .editProfileOverlay {
+  background: rgba(70, 45, 15, 0.3);
+}
+
+body.light-mode .editProfileModal {
+  background: #ffffff;
+
+  border-color: rgba(255, 138, 0, 0.2);
+
+  box-shadow:
+    0 30px 70px rgba(86, 52, 13, 0.15);
+}
+
+body.light-mode .editModalHeader h2 {
+  color: #2b1b0b;
+}
+
+body.light-mode .editInputGroup label {
+  color: #6f4c28;
+}
+
+body.light-mode .editInputWrap,
+body.light-mode .editTextareaWrap {
+  background: #fff8ea;
+
+  border-color: rgba(255, 138, 0, 0.18);
+}
+
+body.light-mode .editInputWrap input,
+body.light-mode .editTextareaWrap textarea {
+  color: #2b1b0b;
+}
+.passwordInputWrap {
+  width: 100%;
+
+  min-height: 50px;
+
+  padding: 0 14px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 11px;
+
+  border-radius: 14px;
+
+  border:
+    1px solid rgba(255, 209, 102, 0.15);
+
+  background:
+    rgba(16, 11, 5, 0.72);
+
+  color: var(--orange);
+
+  transition: 0.25s ease;
+}
+
+.passwordInputWrap:focus-within {
+  border-color: var(--orange);
+
+  box-shadow:
+    0 0 0 3px rgba(255, 138, 0, 0.07);
+}
+
+.passwordInputWrap input {
+  flex: 1;
+
+  min-width: 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: var(--text);
+
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.passwordEyeBtn {
+  width: 34px;
+  height: 34px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: transparent;
+
+  color: var(--muted);
+
+  transition: 0.2s;
+}
+
+.passwordEyeBtn:hover {
+  color: var(--orange);
+
+  background:
+    rgba(255, 138, 0, 0.08);
+}
+
+body.light-mode .passwordInputWrap {
+  background: #fff8ea;
+
+  border-color:
+    rgba(255, 138, 0, 0.18);
+}
+
+body.light-mode .passwordInputWrap input {
+  color: #2b1b0b;
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+  .editProfileModal {
+    padding: 24px 18px;
+  }
+
+  .editModalActions {
+    flex-direction: column-reverse;
+  }
+
+  .cancelEditBtn,
+  .saveProfileBtn {
+    width: 100%;
+  }
+}
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1050px) {
+  .profileDashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .profileSidebar {
+    position: static;
+  }
+
+  .profileStatsGrid {
+    grid-template-columns:
+      repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 750px) {
+  .profileStatsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .profileInfoGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .securityContent {
+    align-items: flex-start;
+
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 550px) {
+  .profileHero,
+  .profileDashboard {
+    width: 92%;
+  }
+
+  .profileSectionCard {
+    padding: 23px 18px;
+  }
+
+  .profileSectionHeader {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+  .profileEditBtn,
+  .viewAllBtn {
+    width: 100%;
+
+    justify-content: center;
+  }
+}

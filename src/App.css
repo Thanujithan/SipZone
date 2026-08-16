@@ -1137,7 +1137,205 @@ body.light-mode .openingRow strong {
 
   border: 2px solid #1a1208;
 }
+/* =====================================================
+   PROFILE MENU FIX
+===================================================== */
 
+.profileMenu {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+}
+
+.profileButton {
+  height: 46px;
+
+  padding: 0 12px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  border: none;
+  border-radius: 28px;
+
+  background: transparent;
+
+  color: var(--text);
+
+  font-family: inherit;
+  font-size: 14px;
+
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.profileButton:hover {
+  background: rgba(255, 138, 0, 0.06);
+}
+
+.profileAvatar {
+  width: 38px;
+  height: 38px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--orange),
+      var(--yellow)
+    );
+
+  color: #ffffff;
+}
+
+.profileName {
+  max-width: 115px;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  font-weight: 500;
+}
+
+.profileArrow {
+  transition: 0.25s ease;
+}
+
+.profileArrow.rotate {
+  transform: rotate(180deg);
+}
+
+/* =========================
+   DROPDOWN
+========================= */
+
+.profileDropdown {
+  position: absolute;
+
+  top: 58px;
+  right: 0;
+
+  width: 190px;
+
+  padding: 8px;
+
+  display: flex;
+  flex-direction: column;
+
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  border: 1px solid rgba(255, 138, 0, 0.16);
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.15);
+
+  z-index: 99999;
+}
+
+.profileDropdownItem {
+  width: 100%;
+
+  padding: 12px 13px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 11px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: transparent;
+
+  color: #2b1b0b;
+
+  font-family: inherit;
+  font-size: 13px;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.profileDropdownItem:hover {
+  background: #fff5e7;
+}
+
+.profileDivider {
+  width: 100%;
+  height: 1px;
+
+  margin: 4px 0;
+
+  background: #ece2d6;
+}
+
+.logoutItem {
+  color: #df3f3f;
+}
+
+.logoutItem:hover {
+  background: #fff0f0;
+
+  color: #c62828;
+}
+
+/* =========================
+   LIGHT MODE
+========================= */
+
+body.light-mode .profileButton {
+  color: #2b1b0b;
+}
+
+body.light-mode .profileDropdown {
+  background: #ffffff;
+
+  border-color: rgba(255, 138, 0, 0.2);
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+body:not(.light-mode) .profileDropdown {
+  background: #211508;
+
+  border-color: rgba(255, 209, 102, 0.18);
+}
+
+body:not(.light-mode) .profileDropdownItem {
+  color: #fff8ea;
+}
+
+body:not(.light-mode) .profileDropdownItem:hover {
+  background: rgba(255, 138, 0, 0.08);
+}
+
+body:not(.light-mode) .profileDivider {
+  background: rgba(255, 209, 102, 0.12);
+}
+
+body:not(.light-mode) .logoutItem {
+  color: #ff7c6b;
+}
 /* =====================================================
    RESPONSIVE
 ===================================================== */
