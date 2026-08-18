@@ -415,6 +415,291 @@ body.light-mode .paymentOption {
   border-color:
     rgba(255, 138, 0, 0.18);
 }
+.checkoutMessage {
+  margin: 18px 0 5px;
+
+  color: var(--orange);
+
+  font-size: 12px;
+  text-align: center;
+}
+
+.placeOrderBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+/* =====================================================
+   PROFILE ORDERS
+===================================================== */
+
+.profileOrdersList {
+  display: flex;
+  flex-direction: column;
+
+  gap: 16px;
+}
+
+.profileOrderCard {
+  padding: 20px;
+
+  border-radius: 18px;
+
+  border:
+    1px solid rgba(255, 209, 102, 0.12);
+
+  background:
+    rgba(255, 138, 0, 0.025);
+
+  transition: 0.3s ease;
+}
+
+.profileOrderCard:hover {
+  transform: translateY(-3px);
+
+  border-color:
+    rgba(255, 138, 0, 0.4);
+}
+
+/* TOP */
+
+.orderCardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+
+  margin-bottom: 18px;
+}
+
+.orderNumber {
+  color: var(--muted);
+
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+.orderCardTop h3 {
+  margin-top: 3px;
+
+  font-size: 15px;
+}
+
+/* STATUS */
+
+.orderStatusBadge {
+  padding: 6px 12px;
+
+  border-radius: 20px;
+
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.orderStatusBadge.pending {
+  color: #ffad32;
+  background: rgba(255, 173, 50, 0.1);
+}
+
+.orderStatusBadge.confirmed {
+  color: #e5bc44;
+  background: rgba(229, 188, 68, 0.1);
+}
+
+.orderStatusBadge.preparing {
+  color: #ff8a00;
+  background: rgba(255, 138, 0, 0.1);
+}
+
+.orderStatusBadge.delivery {
+  color: #5db7ff;
+  background: rgba(93, 183, 255, 0.1);
+}
+
+.orderStatusBadge.delivered {
+  color: #5fd58a;
+  background: rgba(95, 213, 138, 0.1);
+}
+
+.orderStatusBadge.cancelled {
+  color: #ff6f61;
+  background: rgba(255, 111, 97, 0.1);
+}
+
+/* PRODUCTS */
+
+.orderProducts {
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+
+  flex-wrap: wrap;
+
+  margin-bottom: 20px;
+}
+
+.orderProduct {
+  min-width: 160px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+}
+
+.orderProduct img {
+  width: 48px;
+  height: 48px;
+
+  object-fit: cover;
+
+  border-radius: 11px;
+}
+
+.orderProduct div {
+  display: flex;
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.orderProduct strong {
+  color: var(--text);
+
+  font-size: 10px;
+}
+
+.orderProduct span {
+  color: var(--muted);
+
+  font-size: 9px;
+}
+
+.moreOrderItems {
+  color: var(--orange);
+
+  font-size: 10px;
+}
+
+/* BOTTOM */
+
+.orderCardBottom {
+  padding-top: 16px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 35px;
+
+  border-top:
+    1px solid rgba(255, 209, 102, 0.1);
+}
+
+.orderMetaItem {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  color: var(--orange);
+}
+
+.orderMetaItem div {
+  display: flex;
+  flex-direction: column;
+
+  gap: 2px;
+}
+
+.orderMetaItem small,
+.orderTotalAmount small {
+  color: var(--muted);
+
+  font-size: 8px;
+}
+
+.orderMetaItem strong {
+  color: var(--text);
+
+  font-size: 10px;
+}
+
+.orderTotalAmount {
+  margin-left: auto;
+
+  display: flex;
+  flex-direction: column;
+
+  text-align: right;
+}
+
+.orderTotalAmount strong {
+  color: var(--yellow);
+
+  font-size: 16px;
+}
+
+/* LOADING / ERROR */
+
+.ordersLoading,
+.ordersError {
+  padding: 30px;
+
+  text-align: center;
+
+  border-radius: 15px;
+
+  font-size: 11px;
+}
+
+.ordersLoading {
+  color: var(--muted);
+}
+
+.ordersError {
+  color: #ff7666;
+
+  background:
+    rgba(255, 80, 70, 0.05);
+}
+
+/* LIGHT MODE */
+
+body.light-mode .profileOrderCard {
+  background:
+    rgba(255, 138, 0, 0.025);
+
+  border-color:
+    rgba(255, 138, 0, 0.14);
+}
+
+body.light-mode .orderCardTop h3,
+body.light-mode .orderProduct strong,
+body.light-mode .orderMetaItem strong {
+  color: #2b1b0b;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .orderCardBottom {
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    gap: 13px;
+  }
+
+  .orderTotalAmount {
+    width: 100%;
+
+    margin-left: 0;
+
+    text-align: left;
+  }
+}
 
 /* RESPONSIVE */
 

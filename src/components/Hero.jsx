@@ -1,6 +1,9 @@
+import { useNavigate } from "react-router-dom";
 import heroDrinks from "../assets/Coffee & Juice.png";
 
 function Hero() {
+  const navigate = useNavigate();
+
   return (
     <main className="homePage" id="home">
       <section className="hero">
@@ -25,13 +28,21 @@ function Hero() {
           </p>
 
           <div className="heroButtons">
-            <button className="exploreBtn">
+
+            <button
+              className="exploreBtn"
+              onClick={() => navigate("/menu")}
+            >
               Explore Menu <span>→</span>
             </button>
 
-            <button className="orderOutlineBtn">
+            <button
+              className="orderOutlineBtn"
+              onClick={() => navigate("/menu")}
+            >
               Order Now <span>→</span>
             </button>
+
           </div>
 
           <div className="features">
@@ -91,6 +102,7 @@ function Hero() {
 
         <div className="statItem">
           <div className="statIcon">☕</div>
+
           <div>
             <strong>25+</strong>
             <span>Coffee Varieties</span>
@@ -101,6 +113,7 @@ function Hero() {
 
         <div className="statItem">
           <div className="statIcon">🥤</div>
+
           <div>
             <strong>30+</strong>
             <span>Juice Flavours</span>
@@ -111,6 +124,7 @@ function Hero() {
 
         <div className="statItem">
           <div className="statIcon">☺</div>
+
           <div>
             <strong>1K+</strong>
             <span>Happy Customers</span>
@@ -121,6 +135,7 @@ function Hero() {
 
         <div className="statItem">
           <div className="statIcon">☆</div>
+
           <div>
             <strong>4.9</strong>
             <span>Customer Rating</span>

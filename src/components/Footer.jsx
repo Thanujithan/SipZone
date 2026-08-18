@@ -77,7 +77,7 @@ function Footer() {
 
           <p className="contactItem">
             <span>☎</span>
-            +94 XX XXX XXXX
+            +94 752655647
           </p>
 
           <p className="contactItem">

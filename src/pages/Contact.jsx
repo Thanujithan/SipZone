@@ -49,7 +49,7 @@ function Contact() {
 
             <div>
               <h3>Call Us</h3>
-              <p>+94 XX XXX XXXX</p>
+              <p>+94 75 265 5647</p>
             </div>
           </div>
 
